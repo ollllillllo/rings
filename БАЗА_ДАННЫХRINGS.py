@@ -115,7 +115,7 @@ def handle_webapp_data(chat_id, user_id, user_name, data):
     user_fullname = data.get("name", "Не указано")
     user_contact = data.get("contact", "Не указано")
     spots_left = data.get("spots_left", 0)
-[29.04.2026 23:10] Тима Викторов: event_date = data.get("event_date", "Не указана")
+    event_date = data.get("event_date", "Не указана")
     
     # Сохраняем в базу
     save_booking(user_id, user_fullname, user_contact, event_title, event_date, spots_left)
@@ -235,7 +235,7 @@ def main():
                 if data == "my_bookings":
                     handle_my_bookings(chat_id, user_id, callback_id)
                 elif data == "all_bookings":
-[29.04.2026 23:10] Тима Викторов: handle_all_bookings(chat_id, user_id, callback_id)
+                    handle_all_bookings(chat_id, user_id, callback_id)
                 elif data == "stats":
                     handle_stats(chat_id, user_id, callback_id)
                 
