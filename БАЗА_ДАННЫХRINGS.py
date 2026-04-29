@@ -245,5 +245,5 @@ def main():
         
         time.sleep(1)
 
-if name == "__main__":
+if __name__ == "__main__":
     main()
